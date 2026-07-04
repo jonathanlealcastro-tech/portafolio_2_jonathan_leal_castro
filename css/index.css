@@ -1,0 +1,64 @@
+ *{
+    margin: 0;
+ }
+h1{
+    width: 100%;
+    height: 60px;
+    background-color: #e6e6e6;
+    margin: 40px 0;}
+article{ 
+    border: #666666 3px;
+    margin: 0 auto;
+    width: 600px;
+    margin-bottom: 40px;
+}
+h2 {width: 600px;
+    height: 90px;
+    background-color: #666666;
+}
+main{
+    width: 600px;
+    height: 300px;
+    background-color: #23b8dd;
+    display: flex;            
+    justify-content: space-around; 
+    align-items: center;
+}
+div{
+    background-color: #8cc638;
+    width: 150px;
+    height: 240px;
+}
+.foto{
+    width: 150px;
+    height: 240px;
+    background-color: white;
+
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.canserbero{
+    background-image: url(../imagenes/canserbero\ medida.png);
+}
+.tupac{
+    background-image: url(../imagenes/tupac.png);
+}
+.kurt{
+    background-image: url(../imagenes/kurt.png);
+}
+.michael{
+    background-image: url(../imagenes/michael.png);
+}
+.travis{
+    background-image: url(../imagenes/travis.png);
+}
+p{
+    background-color: #fff200;
+    width: 350px;
+    height: 240px;}
+footer{
+     width:100%;
+    height:110px;
+    background-color: #754c00;
+}
